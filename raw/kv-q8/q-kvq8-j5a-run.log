@@ -1,0 +1,11 @@
+gpu-run: NOTICE FROM THE CAMPAIGN OWNER for you, read it now: ~/llm/hc6800/notice/ALL.txt (changed 23:00 UTC)
+21:00:47 server up (nod, ) vram=15096MiB load=1.89
+{"label": "r6f16-ab1", "mode": "nod", "case": "fill2048", "prompt_n": 2048, "prompt_ms": 1614.6, "pp_tps": 1268.4, "dec_n": 256, "dec_tps": 87.7, "draft_n": null, "draft_acc": null, "wall_s": 4.58, "text": "    int32_t n_outputs = 0;\n    for (int i = 0; i < batch.n_t", "load1": 1.91}
+{"label": "r6f16-ab1", "mode": "nod", "case": "fill30720", "prompt_n": 30720, "prompt_ms": 30301.0, "pp_tps": 1013.8, "dec_n": 256, "dec_tps": 72.98, "draft_n": null, "draft_acc": null, "wall_s": 33.85, "text": "    int32_t n_outputs = 0;\n\n    for (int i = 0; i < batch.n_", "load1": 1.95}
+{"label": "r6f16-ab1", "mode": "nod", "case": "fill61440", "prompt_n": 61440, "prompt_ms": 74912.5, "pp_tps": 820.2, "dec_n": 256, "dec_tps": 62.63, "draft_n": null, "draft_acc": null, "wall_s": 79.12, "text": "    int32_t n_outputs = 0;\n    for (int32_t i = 0; i < batch", "load1": 1.99}
+21:02:49 r6f16-ab1 nod done vram=15229MiB peak_note=see srv log
+21:02:53 server up (nod, LLAMA_KV_GLOBAL_TYPE=q8_0) vram=14397MiB load=1.99
+{"label": "q8new-ab1", "mode": "nod", "case": "fill2048", "prompt_n": 2048, "prompt_ms": 1620.6, "pp_tps": 1263.7, "dec_n": 256, "dec_tps": 85.05, "draft_n": null, "draft_acc": null, "wall_s": 4.67, "text": "    int32_t n_outputs = 0;\n    for (int i = 0; i < batch.n_t", "load1": 1.99}
+{"label": "q8new-ab1", "mode": "nod", "case": "fill30720", "prompt_n": 30720, "prompt_ms": 30403.5, "pp_tps": 1010.4, "dec_n": 256, "dec_tps": 75.3, "draft_n": null, "draft_acc": null, "wall_s": 33.84, "text": "    int32_t n_outputs = 0;\n    for (int i = 0; i < batch.n_t", "load1": 2.06}
+{"label": "q8new-ab1", "mode": "nod", "case": "fill61440", "prompt_n": 61440, "prompt_ms": 75279.0, "pp_tps": 816.2, "dec_n": 256, "dec_tps": 67.13, "draft_n": null, "draft_acc": null, "wall_s": 79.19, "text": "    int32_t n_outputs = 0;\n    for (uint32_t i = 0; i < batc", "load1": 2.43}
+21:04:56 q8new-ab1 nod done vram=14529MiB peak_note=see srv log

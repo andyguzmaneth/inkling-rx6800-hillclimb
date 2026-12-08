@@ -1,0 +1,190 @@
+19:26:18 START x-startup #750 load=0.00
+19:26:48 END   x-startup #750 rc=0 30s load=1.53
+19:26:48 WAIT  x-startup #751
+19:26:48 START x-startup #751 load=1.53
+19:27:09 END   x-startup #751 rc=0 21s load=1.23
+19:27:09 WAIT  x-startup #752
+19:27:09 START x-startup #752 load=1.23
+19:27:09 END   x-startup #752 rc=2 0s load=1.23
+19:41:37 WAIT  g-samp #753
+19:41:37 START g-samp #753 load=0.00
+19:41:41 WAIT  x-startup #754
+19:41:46 WAIT  p-prefill2 #755
+19:42:57 END   g-samp #753 rc=0 80s load=1.18
+19:42:57 WAIT  g-samp #756
+19:42:57 START x-startup #754 load=1.18
+19:43:15 END   x-startup #754 rc=0 18s load=0.98
+19:43:16 START p-prefill2 #755 load=0.98
+19:43:18 END   p-prefill2 #755 rc=0 2s load=0.98
+19:43:18 WAIT  p-prefill2 #757
+19:43:19 START g-samp #756 load=0.98
+19:44:38 END   g-samp #756 rc=0 79s load=1.41
+19:44:38 WAIT  g-samp #758
+19:44:38 START p-prefill2 #757 load=1.41
+19:45:17 END   p-prefill2 #757 rc=0 39s load=1.63
+19:45:17 WAIT  p-prefill2 #759
+19:45:18 START g-samp #758 load=1.50
+19:45:58 END   g-samp #758 rc=0 40s load=1.48
+19:45:58 WAIT  g-samp #760
+19:45:59 START p-prefill2 #759 load=1.36
+19:46:39 END   p-prefill2 #759 rc=0 40s load=1.46
+19:46:39 WAIT  p-prefill2 #761
+19:46:40 START g-samp #760 load=1.46
+19:47:19 END   g-samp #760 rc=0 39s load=1.22
+19:47:19 WAIT  g-samp #762
+19:47:21 START p-prefill2 #761 load=1.22
+19:49:39 END   p-prefill2 #761 rc=0 138s load=1.70
+19:49:39 WAIT  p-prefill2 #763
+19:49:40 START g-samp #762 load=1.70
+19:50:15 END   g-samp #762 rc=0 35s load=1.48
+19:50:15 WAIT  g-samp #764
+19:50:15 START p-prefill2 #763 load=1.48
+19:52:38 END   p-prefill2 #763 rc=0 143s load=1.96
+19:52:38 WAIT  p-prefill2 #765
+19:52:39 START g-samp #764 load=1.80
+19:53:14 END   g-samp #764 rc=0 35s load=1.60
+19:53:14 WAIT  g-samp #766
+19:53:14 START p-prefill2 #765 load=1.60
+19:55:37 END   p-prefill2 #765 rc=0 143s load=1.96
+19:55:37 WAIT  p-prefill2 #767
+19:55:38 START g-samp #766 load=1.96
+19:56:50 END   g-samp #766 rc=0 72s load=2.85
+19:56:50 WAIT  g-samp #768
+19:56:51 START p-prefill2 #767 load=2.85
+19:59:06 END   p-prefill2 #767 rc=0 135s load=2.04
+19:59:06 WAIT  p-prefill2 #769
+19:59:07 START g-samp #768 load=2.04
+20:00:20 END   g-samp #768 rc=0 73s load=1.77
+20:00:20 WAIT  g-samp #770
+20:00:20 START p-prefill2 #769 load=1.77
+20:02:36 END   p-prefill2 #769 rc=0 136s load=5.82
+20:02:36 WAIT  p-prefill2 #771
+20:02:36 START g-samp #770 load=5.82
+20:03:50 END   g-samp #770 rc=0 74s load=7.22
+20:03:50 WAIT  g-samp #772
+20:03:52 START p-prefill2 #771 load=7.22
+20:04:01 END   p-prefill2 #771 rc=0 9s load=6.95
+20:04:01 WAIT  p-prefill2 #773
+20:04:02 START g-samp #772 load=6.95
+20:05:18 END   g-samp #772 rc=0 76s load=4.73
+20:05:18 WAIT  g-samp #774
+20:05:19 START p-prefill2 #773 load=4.35
+20:07:38 END   p-prefill2 #773 rc=0 139s load=2.20
+20:07:38 WAIT  p-prefill2 #775
+20:07:40 START g-samp #774 load=2.02
+20:08:53 END   g-samp #774 rc=0 73s load=1.89
+20:08:53 WAIT  g-samp #776
+20:08:54 START p-prefill2 #775 load=1.74
+20:11:08 END   p-prefill2 #775 rc=0 134s load=2.32
+20:11:08 WAIT  p-prefill2 #777
+20:11:09 START g-samp #776 load=2.13
+20:12:21 END   g-samp #776 rc=0 72s load=2.08
+20:12:21 WAIT  g-samp #778
+20:12:22 START p-prefill2 #777 load=2.08
+20:14:36 END   p-prefill2 #777 rc=0 134s load=2.22
+20:14:36 WAIT  p-prefill2 #779
+20:14:38 START g-samp #778 load=2.22
+20:15:58 END   g-samp #778 rc=0 80s load=1.77
+20:15:58 WAIT  g-samp #780
+20:15:58 START p-prefill2 #779 load=1.77
+20:16:06 END   p-prefill2 #779 rc=0 8s load=1.58
+20:16:06 WAIT  p-prefill2 #781
+20:16:08 START g-samp #780 load=1.58
+20:17:28 END   g-samp #780 rc=0 80s load=1.87
+20:17:29 START p-prefill2 #781 load=1.80
+20:18:06 END   p-prefill2 #781 rc=0 37s load=1.89
+20:18:06 WAIT  p-prefill2 #782
+20:18:06 START p-prefill2 #782 load=1.89
+20:18:44 END   p-prefill2 #782 rc=0 38s load=3.10
+20:18:44 WAIT  p-prefill2 #783
+20:18:44 START p-prefill2 #783 load=3.10
+20:21:00 END   p-prefill2 #783 rc=0 136s load=1.94
+20:33:08 WAIT  r7 #784 prio
+20:33:08 START r7 #784 load=0.00
+20:33:28 WAIT  p-prefill2 #785
+20:34:37 WAIT  q-kvq8 #786
+20:38:04 END   r7 #784 rc=0 296s load=1.70
+20:38:05 START p-prefill2 #785 load=1.70
+20:40:22 END   p-prefill2 #785 rc=0 137s load=2.04
+20:40:22 WAIT  p-prefill2 #787
+20:40:23 START q-kvq8 #786 load=2.04
+20:42:48 END   q-kvq8 #786 rc=0 145s load=2.62
+20:42:48 WAIT  q-kvq8 #788
+20:42:49 START p-prefill2 #787 load=2.62
+20:45:04 END   p-prefill2 #787 rc=0 135s load=1.89
+20:45:04 WAIT  p-prefill2 #789
+20:45:06 START q-kvq8 #788 load=1.89
+20:48:11 END   q-kvq8 #788 rc=0 185s load=2.06
+20:48:11 WAIT  q-kvq8 #790
+20:48:12 START p-prefill2 #789 load=2.06
+20:49:13 WAIT  r7 #791 prio
+20:50:29 END   p-prefill2 #789 rc=0 137s load=1.93
+20:50:29 WAIT  p-prefill2 #792
+20:50:31 START r7 #791 load=1.93
+20:55:23 END   r7 #791 rc=0 292s load=1.70
+20:55:24 START q-kvq8 #790 load=1.70
+20:58:28 END   q-kvq8 #790 rc=0 184s load=1.87
+20:58:28 WAIT  q-kvq8 #793
+20:58:28 START p-prefill2 #792 load=1.87
+21:00:44 END   p-prefill2 #792 rc=0 136s load=2.06
+21:00:44 WAIT  p-prefill2 #794
+21:00:44 START q-kvq8 #793 load=1.89
+21:04:58 END   q-kvq8 #793 rc=0 254s load=2.43
+21:04:58 WAIT  q-kvq8 #795
+21:04:58 START p-prefill2 #794 load=2.43
+21:07:17 END   p-prefill2 #794 rc=0 139s load=1.87
+21:07:17 WAIT  p-prefill2 #796
+21:07:18 START q-kvq8 #795 load=1.87
+21:11:25 END   q-kvq8 #795 rc=0 247s load=1.84
+21:11:25 WAIT  q-kvq8 #797
+21:11:25 START p-prefill2 #796 load=1.84
+21:13:41 END   p-prefill2 #796 rc=0 136s load=1.86
+21:13:41 WAIT  p-prefill2 #798
+21:13:42 START q-kvq8 #797 load=1.86
+21:16:49 END   q-kvq8 #797 rc=0 187s load=1.98
+21:16:49 WAIT  q-kvq8 #799
+21:16:49 START p-prefill2 #798 load=1.98
+21:17:57 WAIT  r7 #800 prio
+21:19:03 END   p-prefill2 #798 rc=0 134s load=2.09
+21:19:03 WAIT  p-prefill2 #801
+21:19:03 START r7 #800 load=2.09
+21:22:53 END   r7 #800 rc=0 230s load=2.08
+21:22:53 WAIT  r7 #802 prio
+21:22:53 START r7 #802 load=2.08
+21:26:42 END   r7 #802 rc=0 229s load=1.87
+21:26:42 START q-kvq8 #799 load=1.87
+21:26:57 END   q-kvq8 #799 rc=0 15s load=1.53
+21:26:58 START p-prefill2 #801 load=1.53
+21:29:13 END   p-prefill2 #801 rc=0 135s load=1.94
+21:29:13 WAIT  p-prefill2 #803
+21:29:13 START p-prefill2 #803 load=1.94
+21:31:28 END   p-prefill2 #803 rc=0 135s load=2.02
+21:31:28 WAIT  p-prefill2 #804
+21:31:28 START p-prefill2 #804 load=2.02
+21:33:44 END   p-prefill2 #804 rc=0 136s load=1.95
+21:34:02 WAIT  p-prefill2 #805
+21:34:02 START p-prefill2 #805 load=1.40
+21:35:41 END   p-prefill2 #805 rc=0 99s load=1.75
+21:35:41 WAIT  p-prefill2 #806
+21:35:41 START p-prefill2 #806 load=1.75
+21:36:06 END   p-prefill2 #806 rc=0 25s load=1.67
+21:36:06 WAIT  p-prefill2 #807
+21:36:06 START p-prefill2 #807 load=1.67
+21:37:10 END   p-prefill2 #807 rc=0 64s load=1.67
+21:37:10 WAIT  p-prefill2 #808
+21:37:10 START p-prefill2 #808 load=1.67
+21:37:35 END   p-prefill2 #808 rc=0 25s load=1.62
+21:40:19 WAIT  r7 #809 prio
+21:40:19 START r7 #809 load=0.11
+21:40:23 WAIT  p-prefill2 #810
+21:48:34 END   r7 #809 rc=0 495s load=1.92
+21:48:34 WAIT  r7 #811 prio
+21:48:34 START r7 #811 load=1.92
+22:41:53 END   r7 #811 rc=0 3199s load=1.70
+22:41:54 START p-prefill2 #810 load=1.70
+22:42:31 END   p-prefill2 #810 rc=0 37s load=1.75
+22:42:43 WAIT  r7 #812 prio
+22:42:43 START r7 #812 load=1.48
+22:42:46 END   r7 #812 rc=0 3s load=1.44
+22:42:46 WAIT  r7 #813 prio
+22:42:46 START r7 #813 load=1.44

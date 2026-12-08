@@ -1,0 +1,9 @@
+gpu-run: NOTICE FROM THE CAMPAIGN OWNER for you, read it now: ~/llm/hc6800/notice/ALL.txt (changed 23:00 UTC)
+20:55:26 server up (nod, GGML_CUDA_DISABLE_GRAPHS=1 GGML_CUDA_NODE_PROF=1 GGML_CUDA_PROF_MIN_LAUNCH=500 GGML_CUDA_PROF_EVERY=32 LLAMA_KV_GLOBAL_TYPE=q8_0) vram=14397MiB load=1.64
+{"label": "q8new-nod", "fill": 2048, "prompt_n": 2048, "pp_tps": 1140.8, "dec_n": 160, "dec_tps_profiled": 44.89, "draft_n": null, "draft_acc": null, "wall_s": 5.3, "load1": 1.67, "text": "MASK,\n    /*.name             =*/ \"top-k mask\",\n  "}
+{"label": "q8new-nod", "fill": 30720, "prompt_n": 28676, "pp_tps": 949.9, "dec_n": 160, "dec_tps_profiled": 41.97, "draft_n": null, "draft_acc": null, "wall_s": 34.0, "load1": 1.77, "text": "n_dev_dev);\n        if (state_backend) {\n         "}
+{"label": "q8new-nod", "fill": 61440, "prompt_n": 30724, "pp_tps": 660.6, "dec_n": 160, "dec_tps_profiled": 39.26, "draft_n": null, "draft_acc": null, "wall_s": 50.6, "load1": 1.78, "text": "_TYPE_MTP && model->hparams.router_layer >= 0) {\n "}
+20:57:01 server up (f6, GGML_CUDA_DISABLE_GRAPHS=1 GGML_CUDA_NODE_PROF=1 GGML_CUDA_PROF_MIN_LAUNCH=500 GGML_CUDA_PROF_EVERY=32 LLAMA_KV_GLOBAL_TYPE=q8_0) vram=15136MiB load=1.71
+{"label": "q8new-f6", "fill": 2048, "prompt_n": 2048, "pp_tps": 1100.4, "dec_n": 160, "dec_tps_profiled": 105.98, "draft_n": 125, "draft_acc": 117, "wall_s": 3.4, "load1": 1.66, "text": "MASK,\n    /*.name             =*/ \"top-k mask\",\n  "}
+{"label": "q8new-f6", "fill": 30720, "prompt_n": 28676, "pp_tps": 950.8, "dec_n": 160, "dec_tps_profiled": 88.05, "draft_n": 141, "draft_acc": 112, "wall_s": 32.0, "load1": 1.79, "text": "n_dev_dev);\n        if (state_backend) {\n         "}
+{"label": "q8new-f6", "fill": 61440, "prompt_n": 30724, "pp_tps": 661.0, "dec_n": 160, "dec_tps_profiled": 77.55, "draft_n": 147, "draft_acc": 110, "wall_s": 48.5, "load1": 1.87, "text": "_TYPE_MTP && model->hparams.router_layer >= 0) {\n "}

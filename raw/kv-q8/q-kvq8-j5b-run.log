@@ -1,0 +1,11 @@
+gpu-run: NOTICE FROM THE CAMPAIGN OWNER for you, read it now: ~/llm/hc6800/notice/ALL.txt (changed 23:00 UTC)
+21:07:22 server up (f6, LLAMA_KV_GLOBAL_TYPE=q8_0) vram=15136MiB load=1.88
+{"label": "q8new-ab1", "mode": "f6", "case": "fill2048", "prompt_n": 2048, "prompt_ms": 1610.9, "pp_tps": 1271.3, "dec_n": 256, "dec_tps": 147.02, "draft_n": 232, "draft_acc": 177, "wall_s": 3.4, "text": "    int32_t n_outputs = 0;\n    for (int i = 0; i < batch.n_t", "load1": 1.98}
+{"label": "q8new-ab1", "mode": "f6", "case": "fill30720", "prompt_n": 30720, "prompt_ms": 30371.2, "pp_tps": 1011.5, "dec_n": 256, "dec_tps": 135.88, "draft_n": 221, "draft_acc": 181, "wall_s": 32.3, "text": "    int32_t n_outputs = 0;\n\n    for (uint32_t i = 0; i < bat", "load1": 1.99}
+{"label": "q8new-ab1", "mode": "f6", "case": "fill61440", "prompt_n": 61440, "prompt_ms": 75222.4, "pp_tps": 816.8, "dec_n": 256, "dec_tps": 122.52, "draft_n": 217, "draft_acc": 182, "wall_s": 77.42, "text": "    int32_t n_outputs = 0;\n    for (int32_t i = 0; i < batch", "load1": 2.06}
+21:09:19 q8new-ab1 f6 done vram=15277MiB peak_note=see srv log
+21:09:26 server up (f6, ) vram=15838MiB load=1.98
+{"label": "r6f16-ab1", "mode": "f6", "case": "fill2048", "prompt_n": 2048, "prompt_ms": 1609.4, "pp_tps": 1272.5, "dec_n": 256, "dec_tps": 151.2, "draft_n": 231, "draft_acc": 178, "wall_s": 3.36, "text": "    int32_t n_outputs = 0;\n    for (int i = 0; i < batch.n_t", "load1": 1.98}
+{"label": "r6f16-ab1", "mode": "f6", "case": "fill30720", "prompt_n": 30720, "prompt_ms": 30271.2, "pp_tps": 1014.8, "dec_n": 256, "dec_tps": 128.12, "draft_n": 221, "draft_acc": 181, "wall_s": 32.32, "text": "    int32_t n_outputs = 0;\n\n    for (uint32_t i = 0; i < bat", "load1": 1.99}
+{"label": "r6f16-ab1", "mode": "f6", "case": "fill61440", "prompt_n": 61440, "prompt_ms": 74864.6, "pp_tps": 820.7, "dec_n": 256, "dec_tps": 107.25, "draft_n": 218, "draft_acc": 182, "wall_s": 77.4, "text": "    int32_t n_outputs = 0;\n    for (int32_t i = 0; i < batch", "load1": 2.0}
+21:11:23 r6f16-ab1 f6 done vram=15965MiB peak_note=see srv log

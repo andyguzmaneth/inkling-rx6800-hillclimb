@@ -1,0 +1,13 @@
+gpu-run: NOTICE FROM THE CAMPAIGN OWNER for you, read it now: ~/llm/hc6800/notice/ALL.txt (changed 06:07 UTC)
+r5-12k-f6-r1 events=301 median_gap_ms=24.91 total_ms=2102 big_gaps(idx,ms)=[] excess_ms=0.0
+r5-12k-f6-r2 events=301 median_gap_ms=24.96 total_ms=2107 big_gaps(idx,ms)=[] excess_ms=0.0
+r5-12k-f6-r3 events=301 median_gap_ms=24.91 total_ms=2105 big_gaps(idx,ms)=[] excess_ms=0.0
+fast-12k-f6-r1 events=301 median_gap_ms=24.89 total_ms=2108 big_gaps(idx,ms)=[(41, 34.3)] excess_ms=9.4
+fast-12k-f6-r2 events=301 median_gap_ms=24.93 total_ms=2109 big_gaps(idx,ms)=[(41, 32.5)] excess_ms=7.6
+fast-12k-f6-r3 events=301 median_gap_ms=24.99 total_ms=2113 big_gaps(idx,ms)=[(41, 32.6)] excess_ms=7.6
+r5-12k-nod-r1 events=301 median_gap_ms=12.50 total_ms=3756 big_gaps(idx,ms)=[(129, 18.3)] excess_ms=5.8
+r5-12k-nod-r2 events=301 median_gap_ms=12.51 total_ms=3758 big_gaps(idx,ms)=[(129, 18.7)] excess_ms=6.2
+r5-12k-nod-r3 events=301 median_gap_ms=12.53 total_ms=3767 big_gaps(idx,ms)=[(129, 18.6)] excess_ms=6.1
+fast-12k-nod-r1 events=301 median_gap_ms=12.50 total_ms=3758 big_gaps(idx,ms)=[(129, 20.6)] excess_ms=8.1
+fast-12k-nod-r2 events=301 median_gap_ms=12.52 total_ms=3764 big_gaps(idx,ms)=[(129, 19.6)] excess_ms=7.1
+fast-12k-nod-r3 events=301 median_gap_ms=12.50 total_ms=3758 big_gaps(idx,ms)=[(129, 19.2)] excess_ms=6.7

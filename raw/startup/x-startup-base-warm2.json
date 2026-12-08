@@ -1,0 +1,61 @@
+{
+ "label": "base",
+ "kind": "warm",
+ "args": "-m ~/llm/models/inkling/FastH12.gguf --lora-scaled ~/llm/models/inkling/LoRA-attn-only.gguf:2 --alias inkling-2-mini -fit off -ngl 99 --override-kv inkling2_loop.expert_used_count=int:6 --jinja --chat-template-file ~/llm/templates/inkling-concise.jinja -np 1 -fa on -ub 768 -b 2048 -t 10 -c 65536 -ctk f16 -ctv f16 -md ~/llm/models/inkling/dflash2-incoai-Q8_0.gguf -ngld 99 --spec-type draft-dflash2 --spec-draft-n-max 3 --spec-draft-n-ubatch 128 --spec-draft-sampling probabilistic --host 127.0.0.1 --port 8085",
+ "extra": "",
+ "env": [],
+ "resid_before": [
+  1.0,
+  1.0,
+  1.001
+ ],
+ "load1": "1.66",
+ "health_ok_s": 2.92,
+ "vram_loaded_MiB": 15822,
+ "read_bytes_MiB": 0,
+ "rchar_MiB": 24,
+ "cpu_s": 2.5,
+ "req_first_short": {
+  "wall_ms": 305,
+  "prompt_n": 42,
+  "cache_n": 0,
+  "prompt_ms": 302.3,
+  "pred_n": 1,
+  "pred_ms": 0.0
+ },
+ "req_short_again": {
+  "wall_ms": 26,
+  "prompt_n": 4,
+  "cache_n": 38,
+  "prompt_ms": 23.9,
+  "pred_n": 1,
+  "pred_ms": 0.0
+ },
+ "req_agent_t1": {
+  "wall_ms": 603,
+  "prompt_n": 277,
+  "cache_n": 0,
+  "prompt_ms": 373.6,
+  "pred_n": 32,
+  "pred_ms": 223.2
+ },
+ "req_agent_t2": {
+  "wall_ms": 407,
+  "prompt_n": 19,
+  "cache_n": 273,
+  "prompt_ms": 183.3,
+  "pred_n": 32,
+  "pred_ms": 220.1
+ },
+ "vram_after_req_MiB": 15932,
+ "log_phases_s": {
+  "load_model": 0.02,
+  "target_ctx_done": 1.38,
+  "draft_load": 1.48,
+  "slots_init": 2.79,
+  "model_loaded": 2.81,
+  "listening": 2.81
+ },
+ "vram_first_rise_s": 0.53,
+ "vram_95pct_s": 1.41
+}

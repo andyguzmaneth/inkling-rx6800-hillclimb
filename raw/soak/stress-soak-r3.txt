@@ -1,0 +1,12 @@
+# stress soak-r3 start 22:55:19 envs=
+round 1 done at 420s
+round 2 done at 838s
+round 3 done at 1256s
+round 4 done at 1674s
+round 5 done at 2092s
+round 6 done at 2510s
+round 7 done at 2928s
+round 8 done at 3345s
+round 9 done at 3764s
+SURVIVED 3764s, 9 rounds
+# done

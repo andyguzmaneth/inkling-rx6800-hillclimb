@@ -1,0 +1,17 @@
+gpu-run: NOTICE FROM THE CAMPAIGN OWNER for you, read it now: ~/llm/hc6800/notice/ALL.txt (changed 23:00 UTC)
+21:26:44 SERVER_FAIL ~/llm/hc6800/logs/q-kvq8-j6-q8_0-du64.srv
+0.01.833.901 E llama_model_load_from_file_impl: failed to load model
+0.01.833.904 E common_speculative_init_result: failed to load draft model, '~/llm/models/inkling/dflash2-incoai-Q8_0.gguf'
+0.01.833.912 E srv    load_model: failed to load draft model, '~/llm/models/inkling/dflash2-incoai-Q8_0.gguf'
+0.01.833.928 I srv    operator(): operator(): cleaning up before exit...
+0.01.834.521 E srv  server_run_i: exiting due to model loading error
+SIZING ctx=131072 kv_global=q8_0 du=64 START_FAIL
+21:26:50 server up (f6, LLAMA_KV_GLOBAL_TYPE=q4_0) vram=15728MiB load=1.58
+SIZING ctx=131072 kv_global=q4_0 du=64 load_MiB=15728 warm_MiB=15740
+21:26:55 SERVER_FAIL ~/llm/hc6800/logs/q-kvq8-j6-q8_0-du128.srv
+0.01.846.574 E llama_model_load_from_file_impl: failed to load model
+0.01.846.578 E common_speculative_init_result: failed to load draft model, '~/llm/models/inkling/dflash2-incoai-Q8_0.gguf'
+0.01.846.588 E srv    load_model: failed to load draft model, '~/llm/models/inkling/dflash2-incoai-Q8_0.gguf'
+0.01.846.605 I srv    operator(): operator(): cleaning up before exit...
+0.01.847.470 E srv  server_run_i: exiting due to model loading error
+SIZING ctx=131072 kv_global=q8_0 du=128 START_FAIL

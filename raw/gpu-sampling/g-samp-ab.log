@@ -1,0 +1,36 @@
+19:55:38 START r6-1 bin=~/llm/src-6800/build-hip-r6/bin env=[] load=1.96
+r6-1 T=0.0 seed=42 mean=129.82 | prose=97.1/n196/a0.295 explain=108.7/n400/a0.377 code=164.7/n293/a0.748 refactor=163.2/n288/a0.754 spanish=101.8/n400/a0.336 math=143.4/n172/a0.601
+r6-1 T=0.8 seed=42 mean=128.90 | prose=99.8/n194/a0.310 explain=105.5/n400/a0.358 code=157.7/n309/a0.707 refactor=164.5/n251/a0.768 spanish=97.1/n400/a0.305 math=148.8/n220/a0.644
+r6-1 T=0.8 seed=1 mean=131.21 | prose=115.7/n138/a0.421 explain=102.4/n400/a0.337 code=153.0/n400/a0.679 refactor=158.1/n331/a0.728 spanish=100.5/n400/a0.327 math=157.7/n221/a0.704
+19:56:35 r6-1 vram load/after=15838/15954MiB server=alive requests 0 device_topk=0 refused=0 no_cand=0 full_row=0 compared=0 different=0 ref_refused=0
+19:56:50 END r6-1 load=2.85
+19:59:07 START a1-1 bin=~/llm/wt/g-samp-bins/a1 env=[] load=2.04
+a1-1 T=0.0 seed=42 mean=129.53 | prose=96.6/n196/a0.295 explain=108.2/n400/a0.377 code=164.8/n293/a0.748 refactor=163.2/n288/a0.754 spanish=101.4/n400/a0.336 math=143.0/n172/a0.601
+a1-1 T=0.8 seed=42 mean=129.49 | prose=99.4/n194/a0.310 explain=105.1/n400/a0.358 code=157.6/n309/a0.707 refactor=164.4/n251/a0.768 spanish=96.6/n400/a0.305 math=153.9/n228/a0.676
+a1-1 T=0.8 seed=1 mean=130.97 | prose=115.5/n138/a0.421 explain=101.9/n400/a0.337 code=152.9/n400/a0.679 refactor=157.9/n331/a0.728 spanish=100.1/n400/a0.327 math=157.5/n221/a0.704
+20:00:03 a1-1 vram load/after=15838/15954MiB server=alive requests 19 device_topk=5443 refused=0 no_cand=0 full_row=0 compared=0 different=0 ref_refused=0
+20:00:20 END a1-1 load=1.77
+20:02:36 START all-1 bin=~/llm/wt/g-samp-bins/a1 env=[GGML_CUDA_GSAMP_TOPK_ALL=1] load=5.82
+all-1 T=0.0 seed=42 mean=127.19 | prose=95.1/n196/a0.295 explain=106.3/n400/a0.377 code=162.0/n293/a0.748 refactor=160.4/n288/a0.754 spanish=99.4/n400/a0.336 math=140.0/n172/a0.601
+all-1 T=0.8 seed=42 mean=126.02 | prose=97.5/n194/a0.310 explain=103.1/n400/a0.358 code=154.9/n309/a0.707 refactor=160.6/n251/a0.768 spanish=94.6/n400/a0.305 math=145.4/n220/a0.644
+all-1 T=0.8 seed=1 mean=128.74 | prose=113.6/n138/a0.421 explain=99.9/n400/a0.337 code=150.1/n400/a0.679 refactor=154.7/n331/a0.728 spanish=98.2/n400/a0.327 math=155.9/n221/a0.704
+20:03:34 all-1 vram load/after=15838/15952MiB server=alive requests 19 device_topk=5436 refused=0 no_cand=0 full_row=0 compared=0 different=0 ref_refused=0
+20:03:50 END all-1 load=7.22
+20:04:02 START all-2 bin=~/llm/wt/g-samp-bins/a1 env=[GGML_CUDA_GSAMP_TOPK_ALL=1] load=6.95
+all-2 T=0.0 seed=42 mean=126.62 | prose=94.1/n196/a0.295 explain=105.7/n400/a0.377 code=161.1/n293/a0.748 refactor=159.4/n288/a0.754 spanish=99.3/n400/a0.336 math=140.0/n172/a0.601
+all-2 T=0.8 seed=42 mean=122.54 | prose=97.3/n194/a0.310 explain=81.5/n400/a0.358 code=154.2/n309/a0.707 refactor=160.2/n251/a0.768 spanish=94.6/n400/a0.305 math=147.4/n220/a0.644
+all-2 T=0.8 seed=1 mean=129.60 | prose=112.5/n138/a0.421 explain=100.4/n400/a0.337 code=151.7/n400/a0.679 refactor=157.0/n331/a0.728 spanish=99.4/n400/a0.327 math=156.5/n221/a0.704
+20:05:01 all-2 vram load/after=15838/15952MiB server=alive requests 19 device_topk=5436 refused=0 no_cand=0 full_row=0 compared=0 different=0 ref_refused=0
+20:05:18 END all-2 load=4.73
+20:07:40 START a1-2 bin=~/llm/wt/g-samp-bins/a1 env=[] load=2.02
+a1-2 T=0.0 seed=42 mean=129.52 | prose=96.6/n196/a0.295 explain=108.3/n400/a0.377 code=164.8/n293/a0.748 refactor=163.1/n288/a0.754 spanish=101.4/n400/a0.336 math=142.9/n172/a0.601
+a1-2 T=0.8 seed=42 mean=128.69 | prose=99.4/n194/a0.310 explain=105.1/n400/a0.358 code=157.8/n309/a0.707 refactor=164.5/n251/a0.768 spanish=96.6/n400/a0.305 math=148.9/n220/a0.644
+a1-2 T=0.8 seed=1 mean=130.99 | prose=115.5/n138/a0.421 explain=102.0/n400/a0.337 code=153.0/n400/a0.679 refactor=158.0/n331/a0.728 spanish=100.0/n400/a0.327 math=157.5/n221/a0.704
+20:08:36 a1-2 vram load/after=15838/15954MiB server=alive requests 19 device_topk=5436 refused=0 no_cand=0 full_row=0 compared=0 different=0 ref_refused=0
+20:08:53 END a1-2 load=1.89
+20:11:09 START r6-2 bin=~/llm/src-6800/build-hip-r6/bin env=[] load=2.13
+r6-2 T=0.0 seed=42 mean=129.82 | prose=96.8/n196/a0.295 explain=108.8/n400/a0.377 code=164.8/n293/a0.748 refactor=163.3/n288/a0.754 spanish=101.9/n400/a0.336 math=143.4/n172/a0.601
+r6-2 T=0.8 seed=42 mean=128.95 | prose=99.8/n194/a0.310 explain=105.5/n400/a0.358 code=157.8/n309/a0.707 refactor=164.4/n251/a0.768 spanish=97.1/n400/a0.305 math=149.1/n220/a0.644
+r6-2 T=0.8 seed=1 mean=131.22 | prose=115.7/n138/a0.421 explain=102.6/n400/a0.337 code=152.8/n400/a0.679 refactor=158.1/n331/a0.728 spanish=100.4/n400/a0.327 math=157.7/n221/a0.704
+20:12:05 r6-2 vram load/after=15838/15954MiB server=alive requests 0 device_topk=0 refused=0 no_cand=0 full_row=0 compared=0 different=0 ref_refused=0
+20:12:21 END r6-2 load=2.08

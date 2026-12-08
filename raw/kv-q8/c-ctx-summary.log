@@ -1,0 +1,18 @@
+04:23:46 j1-32k ok vram_before=16 load=15808 warm=15888 peak=15977 MiB
+04:23:51 j1-64k NOFIT 0.01.985.937 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 1212.94 MiB on device 0: cudaMalloc failed: out of memory 0.01.985.949 E ggml_gallocr_reserve_n_impl: failed to allocate ROCm0 buf
+04:23:53 j1-128k NOFIT 0.01.570.998 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 280.00 MiB on device 0: cudaMalloc failed: out of memory 0.01.571.007 E ggml_backend_buft_alloc_buffer_n_default: failed to alloca
+04:29:50 j2-32k-du256 ok vram_before=16 load=14992 warm=15072 peak=15072 MiB
+04:29:55 j2-32k-du128 ok vram_before=16 load=14790 warm=14870 peak=0 MiB
+04:29:59 j2-32k-du64 ok vram_before=16 load=14688 warm=14769 peak=0 MiB
+04:30:04 j2-c65536-du128 ok vram_before=16 load=15956 warm=16016 peak=0 MiB
+04:30:08 j2-c98304-du128 NOFIT 0.01.804.797 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 501.42 MiB on device 0: cudaMalloc failed: out of memory 0.01.804.806 E ggml_backend_buft_alloc_buffer_n_default: failed to alloca
+04:30:10 j2-64k-nod ok vram_before=12160 load=15096 warm=15119 peak=0 MiB
+04:38:22 j3-64k-du128 ok vram_before=16 load=15956 warm=16024 peak=16106 MiB
+04:38:27 j3-128k-q8-du64 NOFIT 0.01.937.865 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 501.42 MiB on device 0: cudaMalloc failed: out of memory 0.01.937.874 E ggml_backend_buft_alloc_buffer_n_default: failed to alloca
+04:38:30 j3-112k-q8-du64 ok vram_before=16 load=16353 warm=16346 peak=0 MiB
+04:48:42 j4-96k-q8-du128 ok vram_before=16 load=16068 warm=16101 peak=16184 MiB
+04:57:11 j6-nod64k-f16 ok vram_before=16 load=15096 warm=15119 peak=15229 MiB
+04:59:03 j6-nod64k-q8 ok vram_before=16 load=14397 warm=14420 peak=14529 MiB
+05:24:50 j11-32k-ctl ok vram_before=16 load=15808 warm=15888 peak=15977 MiB
+05:28:31 j12-64k-du64 ok vram_before=16 load=15854 warm=15922 peak=15989 MiB
+05:32:12 j12-128k-q4-du64 ok vram_before=16 load=15758 warm=15771 peak=15854 MiB

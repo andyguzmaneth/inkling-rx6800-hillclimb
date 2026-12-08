@@ -1,0 +1,28 @@
+gpu-run: NOTICE FROM THE CAMPAIGN OWNER for you, read it now: ~/llm/hc6800/notice/ALL.txt (changed 23:00 UTC)
+20:40:23 j2 start load=2.04
+TBO_on rc=0   32/32 tests passed fail_lines=0 q8g_calls_logged=4
+TBO_off rc=0   32/32 tests passed fail_lines=0 q8g_calls_logged=0
+TBO_VERDICT PASS
+  20:40:30 server up (nod, LLAMA_KV_GLOBAL_TYPE=q8_0 GGML_INKLING2_Q8G_LOG=3) vram=14397MiB load=1.95
+  code30k prompt_n 29946 pp 1012.7 dec 71.3 '    for (uint32_t i = 0; i < batch.n_tokens; ++i) {\n        '
+  wiki30k prompt_n 29982 pp 1018.6 dec 71.5 '  1st Battalion, 9th Infantry Regiment, 2nd Infantry Divisio'
+  Q8G call: K=q8_0 nq=1 nkv=256 q_heads=24 kv_heads=8 bias=1 sinks=1
+  Q8G call: K=q8_0 nq=1 nkv=256 q_heads=24 kv_heads=8 bias=1 sinks=1
+  Q8G call: K=q8_0 nq=1 nkv=256 q_heads=24 kv_heads=8 bias=1 sinks=1
+  20:41:37 server up (nod, LLAMA_KV_GLOBAL_TYPE=q8_0 GGML_INKLING2_NO_FA_Q8G=1) vram=14397MiB load=2.25
+  code30k prompt_n 29946 pp 1012.4 dec 58.5 '    for (uint32_t i = 0; i < batch.n_tokens; ++i) {\n        '
+  20:42:15 server up (f6, LLAMA_KV_GLOBAL_TYPE=q8_0 GGML_INKLING2_Q8G_LOG=3) vram=15136MiB load=3.11
+  code30k prompt_n 29946 pp 1017.3 dec 120.5 '    for (uint32_t i = 0; i < batch.n_tokens; ++i) {\n        '
+  Q8G call: K=q8_0 nq=1 nkv=256 q_heads=24 kv_heads=8 bias=1 sinks=1
+  Q8G call: K=q8_0 nq=1 nkv=256 q_heads=24 kv_heads=8 bias=1 sinks=1
+  Q8G call: K=q8_0 nq=1 nkv=256 q_heads=24 kv_heads=8 bias=1 sinks=1
+== q8-new vs q8-old path, NOD (same KV bytes; expect near-identical)
+code30k: n=128 text_equal=False first_divergence=41 top1_lp_absdiff mean=0.0070 max=0.0967 top5_maxdiff mean=0.3792 argmax_flips_on_same_context=1
+== f16 (R6) vs q8-new, NOD
+code30k: n=128 text_equal=False first_divergence=93 top1_lp_absdiff mean=0.0195 max=0.3025 top5_maxdiff mean=0.7769 argmax_flips_on_same_context=1
+wiki30k: n=128 text_equal=False first_divergence=4 top1_lp_absdiff mean=0.2063 max=0.3553 top5_maxdiff mean=0.3920 argmax_flips_on_same_context=1
+== f16 (R6) vs q8-new, F6
+code30k: n=128 text_equal=False first_divergence=92 top1_lp_absdiff mean=0.0176 max=0.2109 top5_maxdiff mean=0.9245 argmax_flips_on_same_context=1
+== q8-new NOD vs q8-new F6 (decode vs verify kernel)
+code30k: n=128 text_equal=True first_divergence=None top1_lp_absdiff mean=0.0102 max=0.0952 top5_maxdiff mean=0.6022 argmax_flips_on_same_context=0
+20:42:48 j2 end load=2.62

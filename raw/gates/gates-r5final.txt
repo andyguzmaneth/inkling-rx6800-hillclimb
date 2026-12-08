@@ -1,0 +1,11 @@
+# gates r5final 2026-12-06T18:59:48Z
+{"name": "r5final", "time": "19:00", "toolcall": "16/20", "has_call": 20, "json_ok": 20, "multi_ok": "4/5", "errors": 0, "wall_s": 15, "fails": [[3, "old_str !~ debug: false"], [9, "wrong tool (want ['str_replace_editor'])"], [11, "command !~ runserver"], [17, "wrong tool (want ['str_replace_editor'])"]]}
+{"name": "r5final", "time": "19:00", "spanish": "20/20", "refusals": 0, "truncated": 0, "voseo_replies": 0, "tuteo_replies": 3, "tok_mean": 182, "wall_s": 40}
+{"case": "31000:0.5", "prompt_tok": 30040, "ok": true, "ans": "amber-compass-9047", "s": 32.6, "pp_tps": 977.0, "dec_tps": 45.0, "gen_tok": 84}
+r5final 4/4
+{"name": "r5final", "time": "19:02", "visible": "0/20", "visible_refused": [], "heldout": "0/20", "heldout_refused": []}
+{"name": "r5final", "effort": "low", "sys": "none", "time": "19:06", "gsm_acc": "39/40", "gsm_total_s": 33.9, "gsm_tokens_mean": 82, "math_acc": "29/30", "math_total_s": 120.7, "math_tokens_mean": 480}
+{"name": "r5final", "time": "19:08", "effort": "low", "he_pass": "41/41", "wall_s": 118, "tok_mean": 334, "s_mean": 5.7, "truncated": 0, "cph": 347.9, "fails": []}
+9.01.697.794 I slot print_timing: id  0 | task 17869 | draft acceptance = 0.55185 (  149 accepted /   270 generated), mean len =  2.66
+server errors: 0
+# done 19:08:47

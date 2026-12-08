@@ -1,0 +1,29 @@
+gpu-run: NOTICE FROM THE CAMPAIGN OWNER for you, read it now: ~/llm/hc6800/notice/ALL.txt (changed 06:07 UTC)
+EQ_NOD_IDENTICAL
+EQ_F6_IDENTICAL
+g-rebuild-ctl1 dec=92.6 92.5 92.6 med=92.6 pp4k=1227 vram=13931MiB 
+g-rebuild-cand1 dec=92.2 92.3 92.2 med=92.2 pp4k=1226 vram=13931MiB 
+g-rebuild-ctl2 dec=92.7 92.5 92.7 med=92.7 pp4k=1226 vram=13931MiB 
+g-rebuild-cand2 dec=92.7 92.7 92.6 med=92.7 pp4k=1226 vram=13931MiB 
+EQP_NOD_IDENTICAL
+EQP_F6_IDENTICAL
+g-rebuild 1 205 365 365
+g-rebuild 2 195 294 294
+g-rebuild 3 193 218 218
+g-rebuild 4 191 167 167
+g-rebuild 5 144 163 163
+g-rebuild 6 248 325 325
+g-rebuild 7 122 177 177
+g-rebuild 8 141 131 131
+g-rebuild 9 363 528 528
+prompt 0: ptok 205 gen 365/365 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/365 max_abs_logprob_diff=0
+prompt 1: ptok 195 gen 294/294 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/294 max_abs_logprob_diff=0
+prompt 2: ptok 193 gen 218/218 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/218 max_abs_logprob_diff=0
+prompt 3: ptok 191 gen 167/167 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/167 max_abs_logprob_diff=0
+prompt 4: ptok 144 gen 163/163 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/163 max_abs_logprob_diff=0
+prompt 5: ptok 248 gen 325/325 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/325 max_abs_logprob_diff=0
+prompt 6: ptok 122 gen 177/177 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/177 max_abs_logprob_diff=0
+prompt 7: ptok 141 gen 131/131 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/131 max_abs_logprob_diff=0
+prompt 8: ptok 363 gen 528/528 text_equal=True first_token_diff=None first_logprob_diff=None tokens_with_logprob_diff_before_split=0/528 max_abs_logprob_diff=0
+EQ_FAST_NOD_IDENTICAL
+EQ_FAST_F6_IDENTICAL

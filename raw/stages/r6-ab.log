@@ -1,0 +1,18 @@
+07:35:18 r5-rep1 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 1205 1882 1213 3655 1053 11855 vram load/after-pp/after-panel=15956/16082/16092MiB server=alive
+r6ab-r5-rep1 T=0.0 mean=122.5 | prose=92.7/a0.30 explain=103.9/a0.39 code=155.7/a0.75 refactor=151.9/a0.75 spanish=96.0/a0.34 math=134.5/a0.60
+r6ab-r5-rep1 T=0.8 mean=107.1 | prose=91.6/a0.29 explain=94.3/a0.32 code=148.9/a0.71 refactor=137.3/a0.64 spanish=87.5/a0.27 math=82.9/a0.57
+07:36:31 r6-rep1 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 1210 1882 1213 3655 1057 11855 vram load/after-pp/after-panel=15956/16088/16099MiB server=alive
+r6ab-r6-rep1 T=0.0 mean=126.0 | prose=94.6/a0.30 explain=106.4/a0.39 code=159.4/a0.75 refactor=157.8/a0.75 spanish=99.2/a0.34 math=138.9/a0.60
+r6ab-r6-rep1 T=0.8 mean=118.0 | prose=93.6/a0.29 explain=96.5/a0.32 code=153.2/a0.71 refactor=141.5/a0.64 spanish=89.4/a0.27 math=134.1/a0.57
+07:37:42 r6sl-rep1 env=[LLAMA_DFLASH2_SHORTLIST=~/llm/hc6800/s-spec-shortlist-45k.i32] f6-64k pp(tok/s,n) 2k/4k/12k: 1234 1882 1225 3655 1167 11855 vram load/after-pp/after-panel=15838/15964/15974MiB server=alive
+r6ab-r6sl-rep1 T=0.0 mean=128.9 | prose=96.3/a0.29 explain=108.0/a0.38 code=163.4/a0.75 refactor=162.2/a0.75 spanish=101.2/a0.34 math=142.4/a0.60
+r6ab-r6sl-rep1 T=0.8 mean=120.8 | prose=95.6/a0.29 explain=98.5/a0.32 code=157.2/a0.71 refactor=145.0/a0.64 spanish=92.2/a0.28 math=136.0/a0.56
+07:38:55 r6sl-rep2 env=[LLAMA_DFLASH2_SHORTLIST=~/llm/hc6800/s-spec-shortlist-45k.i32] f6-64k pp(tok/s,n) 2k/4k/12k: 735 1882 1221 3655 1166 11855 vram load/after-pp/after-panel=15838/15964/15974MiB server=alive
+r6ab-r6sl-rep2 T=0.0 mean=129.0 | prose=96.5/a0.29 explain=107.9/a0.38 code=163.9/a0.75 refactor=162.4/a0.75 spanish=101.3/a0.34 math=142.2/a0.60
+r6ab-r6sl-rep2 T=0.8 mean=120.9 | prose=96.0/a0.29 explain=98.6/a0.32 code=157.4/a0.71 refactor=145.1/a0.64 spanish=92.3/a0.28 math=136.3/a0.56
+07:40:06 r6-rep2 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 1229 1882 1225 3655 1167 11855 vram load/after-pp/after-panel=15956/16082/16092MiB server=alive
+r6ab-r6-rep2 T=0.0 mean=126.0 | prose=94.8/a0.30 explain=106.3/a0.39 code=159.6/a0.75 refactor=158.2/a0.75 spanish=99.2/a0.34 math=138.2/a0.60
+r6ab-r6-rep2 T=0.8 mean=118.0 | prose=93.6/a0.29 explain=96.5/a0.32 code=152.9/a0.71 refactor=141.6/a0.64 spanish=89.4/a0.27 math=133.8/a0.57
+07:41:19 r5-rep2 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 1212 1882 1217 3655 1053 11855 vram load/after-pp/after-panel=15956/16082/16092MiB server=alive
+r6ab-r5-rep2 T=0.0 mean=123.2 | prose=92.8/a0.30 explain=104.1/a0.39 code=155.8/a0.75 refactor=154.1/a0.75 spanish=97.0/a0.34 math=135.3/a0.60
+r6ab-r5-rep2 T=0.8 mean=115.3 | prose=91.7/a0.29 explain=94.3/a0.32 code=149.6/a0.71 refactor=138.0/a0.64 spanish=87.5/a0.27 math=130.8/a0.57

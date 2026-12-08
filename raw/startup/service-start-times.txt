@@ -1,0 +1,14 @@
+# Service start to "listening" from the service journal (UTC). Hostname and process ids removed.
+# columns: service start | llama-server "listening" log line | elapsed
+2026-12-06T01:25:18 | 2026-12-06T01:25:25 | 6.9 s  (cold after a stop)
+2026-12-06T01:38:55 | 2026-12-06T01:38:57 | 1.7 s  (warm)
+2026-12-06T01:39:35 | 2026-12-06T01:39:37 | 1.7 s  (warm)
+2026-12-06T01:44:53 | 2026-12-06T01:44:54 | 1.7 s  (warm)
+2026-12-06T15:29:48 | 2026-12-06T15:29:50 | 2.1 s  (warm)
+2026-12-06T20:54:54 | 2026-12-06T20:55:01 | 7.2 s
+2026-12-07T12:30:08 | 2026-12-07T12:30:11 | 2.1 s
+2026-12-07T14:12:52 | 2026-12-07T14:12:55 | 3.2 s
+2026-12-07T21:59:38 | 2026-12-07T21:59:50 | 11.6 s (first start after a host power loss and reboot)
+2026-12-08T05:26:43 | 2026-12-08T05:28:07 | 83.7 s (unrelated CPU job running, host memory pressure)
+# The server's own clock on the last line: "1.23.677.395 I srv server_on_li: listening" (1 min 23.7 s after process start).
+# Builds and args differ between lines (32K before 2026-12-07 06:08 UTC, 64K after). Use x-startup-*.json for the controlled cold/warm numbers.

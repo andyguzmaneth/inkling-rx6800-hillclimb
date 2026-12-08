@@ -1,0 +1,7 @@
+# stress sclk2000 start 15:37:19 envs=
+round 1 done at 509s
+round 2 done at 1018s
+round 3 done at 1526s
+round 4 done at 2034s
+SURVIVED 2034s, 4 rounds
+# done

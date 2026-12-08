@@ -1,0 +1,6 @@
+# s-prob-D3 seed=3 args=[] bin=~/llm/src-6800/build-hip-r5/bin 2026-12-07T04:48:47Z
+{"name": "s-prob-D3", "effort": "low", "sys": "none", "time": "04:51", "gsm_acc": "40/40", "gsm_total_s": 34.7, "gsm_tokens_mean": 84, "math_acc": "30/30", "math_total_s": 108.6, "math_tokens_mean": 430}
+{"name": "s-prob-D3", "time": "04:53", "effort": "low", "he_pass": "41/41", "wall_s": 113, "tok_mean": 316, "s_mean": 5.5, "truncated": 0, "cph": 362.53, "fails": []}
+4.18.461.812 I slot print_timing: id  0 | task 10605 | draft acceptance = 0.53901 (   76 accepted /   141 generated), mean len =  2.62
+server errors: 0
+# done 04:53:06

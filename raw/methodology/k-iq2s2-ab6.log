@@ -1,0 +1,18 @@
+23:26:37 R6-rep1 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 1137 1882 1165 3655 1031 11855 vram load/after-pp/after-panel=15839/15962/15973MiB server=alive
+k-iq2s2-ab6-R6-rep1 T=0.0 mean=109.5 | prose=61.0/a0.29 explain=79.6/a0.38 code=145.0/a0.75 refactor=150.2/a0.75 spanish=91.7/a0.34 math=129.6/a0.60
+k-iq2s2-ab6-R6-rep1 T=0.8 mean=116.7 | prose=91.9/a0.31 explain=95.8/a0.36 code=142.6/a0.71 refactor=150.3/a0.77 spanish=87.9/a0.31 math=131.8/a0.64
+23:28:16 m1-rep1 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 706 1882 1165 3655 1133 11855 vram load/after-pp/after-panel=15838/15965/15974MiB server=alive
+k-iq2s2-ab6-m1-rep1 T=0.0 mean=112.1 | prose=61.8/a0.29 explain=100.5/a0.38 code=154.0/a0.75 refactor=144.8/a0.75 spanish=76.2/a0.34 math=135.1/a0.60
+k-iq2s2-ab6-m1-rep1 T=0.8 mean=115.7 | prose=96.3/a0.31 explain=98.4/a0.36 code=138.6/a0.71 refactor=148.9/a0.77 spanish=73.7/a0.31 math=138.4/a0.64
+23:55:14 d1-rep2 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 1168 1882 1183 3655 1130 11855 vram load/after-pp/after-panel=15839/15965/15974MiB server=alive
+k-iq2s2-ab6-d1-rep2 T=0.0 mean=118.3 | prose=90.0/a0.29 explain=80.8/a0.38 code=160.9/a0.75 refactor=146.1/a0.75 spanish=93.7/a0.34 math=138.3/a0.60
+k-iq2s2-ab6-d1-rep2 T=0.8 mean=121.2 | prose=91.4/a0.31 explain=100.3/a0.36 code=145.9/a0.71 refactor=159.5/a0.77 spanish=92.7/a0.31 math=137.5/a0.64
+23:57:40 R6-rep2 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 720 1882 1153 3655 1141 11855 vram load/after-pp/after-panel=15838/15965/15974MiB server=alive
+k-iq2s2-ab6-R6-rep2 T=0.0 mean=112.7 | prose=60.2/a0.29 explain=98.1/a0.38 code=151.4/a0.75 refactor=144.0/a0.75 spanish=92.0/a0.34 math=130.2/a0.60
+k-iq2s2-ab6-R6-rep2 T=0.8 mean=111.3 | prose=60.8/a0.31 explain=95.5/a0.36 code=146.5/a0.71 refactor=146.3/a0.77 spanish=89.8/a0.31 math=128.7/a0.64
+23:59:42 R6-rep3 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 1149 1882 1178 3655 1137 11855 vram load/after-pp/after-panel=15839/15965/15974MiB server=alive
+k-iq2s2-ab6-R6-rep3 T=0.0 mean=114.0 | prose=60.5/a0.29 explain=100.3/a0.38 code=151.9/a0.75 refactor=149.9/a0.75 spanish=94.5/a0.34 math=126.9/a0.60
+k-iq2s2-ab6-R6-rep3 T=0.8 mean=116.8 | prose=92.2/a0.31 explain=95.2/a0.36 code=143.7/a0.71 refactor=144.9/a0.77 spanish=89.5/a0.31 math=135.2/a0.64
+00:01:41 d1-rep3 env=[] f6-64k pp(tok/s,n) 2k/4k/12k: 1140 1882 1143 3655 1135 11855 vram load/after-pp/after-panel=15839/15965/15974MiB server=alive
+k-iq2s2-ab6-d1-rep3 T=0.0 mean=116.2 | prose=61.0/a0.29 explain=99.1/a0.38 code=160.4/a0.75 refactor=153.9/a0.75 spanish=94.4/a0.34 math=128.5/a0.60
+k-iq2s2-ab6-d1-rep3 T=0.8 mean=118.1 | prose=91.8/a0.31 explain=100.8/a0.36 code=151.0/a0.71 refactor=155.8/a0.77 spanish=72.1/a0.31 math=136.9/a0.64

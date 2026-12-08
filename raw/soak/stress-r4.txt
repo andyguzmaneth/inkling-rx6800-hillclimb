@@ -1,0 +1,13 @@
+# stress r4 start 12:57:33 envs=LLAMA_ARG_CHAT_TEMPLATE_KWARGS={"reasoning_effort":"low"}
+round 1 done at 373s
+round 2 done at 749s
+round 3 done at 1120s
+round 4 done at 1490s
+round 5 done at 1858s
+round 6 done at 2227s
+round 7 done at 2596s
+round 8 done at 2965s
+round 9 done at 3334s
+round 10 done at 3701s
+SURVIVED 3701s, 10 rounds
+# done

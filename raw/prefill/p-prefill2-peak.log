@@ -1,0 +1,42 @@
+--- run 1
+device AMD Radeon RX 6800 CUs=30 clockRate(reported)=2475000 kHz sclk_before=500 MHz
+ALU fp32 fma     7.57 TFLOPS  (17.032 ms)  implied clock if 1 fma/lane/clk: 1970 MHz
+ALU fp16 pk fma  15.15 TFLOPS  (17.012 ms)  implied clock if 2 fma/lane/clk: 1972 MHz
+ALU int8 dot4    57.52 TOPS    (8.960 ms)  implied clock if 4 mac/lane/clk: 3745 MHz
+GEMM f16 in, f32 acc, f16 out     M=2304 N=768 K=2304 best 0.405 ms = 20.12 TOPS
+GEMM f32                          M=2304 N=768 K=2304 best 0.680 ms = 11.99 TOPS
+GEMM int8 in, int32 out           M=2304 N=768 K=2304 best 0.336 ms = 24.28 TOPS
+GEMM f16 in, f32 acc, f16 out     M=3072 N=768 K=2304 best 0.505 ms = 21.53 TOPS
+GEMM f32                          M=3072 N=768 K=2304 best 0.874 ms = 12.43 TOPS
+GEMM int8 in, int32 out           M=3072 N=768 K=2304 best 0.506 ms = 21.50 TOPS
+GEMM f16 in, f32 acc, f16 out     M=2304 N=768 K=1152 best 0.200 ms = 20.41 TOPS
+GEMM f32                          M=2304 N=768 K=1152 best 0.413 ms = 9.87 TOPS
+GEMM int8 in, int32 out           M=2304 N=768 K=1152 best 0.207 ms = 19.65 TOPS
+GEMM f16 in, f32 acc, f16 out     M=4608 N=768 K=2304 best 0.740 ms = 22.02 TOPS
+GEMM f32                          M=4608 N=768 K=2304 best 1.305 ms = 12.49 TOPS
+GEMM int8 in, int32 out           M=4608 N=768 K=2304 best 0.659 ms = 24.76 TOPS
+GEMM f16 in, f32 acc, f16 out     M=4096 N=4096 K=4096 best 5.637 ms = 24.38 TOPS
+GEMM f32                          M=4096 N=4096 K=4096 best 10.065 ms = 13.65 TOPS
+GEMM int8 in, int32 out           M=4096 N=4096 K=4096 best 5.083 ms = 27.04 TOPS
+sclk_after=2000 MHz
+--- run 2
+device AMD Radeon RX 6800 CUs=30 clockRate(reported)=2475000 kHz sclk_before=1600 MHz
+ALU fp32 fma     7.56 TFLOPS  (17.047 ms)  implied clock if 1 fma/lane/clk: 1968 MHz
+ALU fp16 pk fma  15.14 TFLOPS  (17.020 ms)  implied clock if 2 fma/lane/clk: 1971 MHz
+ALU int8 dot4    57.49 TOPS    (8.965 ms)  implied clock if 4 mac/lane/clk: 3743 MHz
+GEMM f16 in, f32 acc, f16 out     M=2304 N=768 K=2304 best 0.406 ms = 20.08 TOPS
+GEMM f32                          M=2304 N=768 K=2304 best 0.675 ms = 12.07 TOPS
+GEMM int8 in, int32 out           M=2304 N=768 K=2304 best 0.337 ms = 24.22 TOPS
+GEMM f16 in, f32 acc, f16 out     M=3072 N=768 K=2304 best 0.508 ms = 21.41 TOPS
+GEMM f32                          M=3072 N=768 K=2304 best 0.878 ms = 12.39 TOPS
+GEMM int8 in, int32 out           M=3072 N=768 K=2304 best 0.508 ms = 21.40 TOPS
+GEMM f16 in, f32 acc, f16 out     M=2304 N=768 K=1152 best 0.202 ms = 20.23 TOPS
+GEMM f32                          M=2304 N=768 K=1152 best 0.414 ms = 9.86 TOPS
+GEMM int8 in, int32 out           M=2304 N=768 K=1152 best 0.208 ms = 19.62 TOPS
+GEMM f16 in, f32 acc, f16 out     M=4608 N=768 K=2304 best 0.746 ms = 21.85 TOPS
+GEMM f32                          M=4608 N=768 K=2304 best 1.312 ms = 12.43 TOPS
+GEMM int8 in, int32 out           M=4608 N=768 K=2304 best 0.659 ms = 24.73 TOPS
+GEMM f16 in, f32 acc, f16 out     M=4096 N=4096 K=4096 best 5.684 ms = 24.18 TOPS
+GEMM f32                          M=4096 N=4096 K=4096 best 10.075 ms = 13.64 TOPS
+GEMM int8 in, int32 out           M=4096 N=4096 K=4096 best 5.094 ms = 26.98 TOPS
+sclk_after=2000 MHz

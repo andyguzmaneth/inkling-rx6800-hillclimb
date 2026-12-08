@@ -1,0 +1,3 @@
+SHORT n_in=577 cache_n=[0, 0, 0] pp_med=1285.2 tg_med=186.81 tg_all=[186.81, 186.74, 186.86] wall_med=1.132s avg_w=141 max_w=155 Wh_per_1k_gen=0.345
+LONG n_in=4096 cache_n=0 pp=1259.0 tg=None wall=3.3s avg_w=147 max_w=160 Wh=0.134 Wh_per_1k_prompt=0.0328
+LONG n_in=60000 cache_n=0 pp=804.9 tg=100.68481530282345 wall=75.9s avg_w=144 max_w=160 Wh=3.031 Wh_per_1k_prompt=0.0505

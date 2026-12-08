@@ -1,0 +1,6 @@
+# s-prob-P3 seed=3 args=[--spec-draft-sampling probabilistic] bin=~/llm/src-6800/build-hip-r5/bin 2026-12-07T04:59:09Z
+{"name": "s-prob-P3", "effort": "low", "sys": "none", "time": "05:01", "gsm_acc": "37/40", "gsm_total_s": 32.1, "gsm_tokens_mean": 80, "math_acc": "28/30", "math_total_s": 134.7, "math_tokens_mean": 549}
+{"name": "s-prob-P3", "time": "05:04", "effort": "low", "he_pass": "39/41", "wall_s": 129, "tok_mean": 399, "s_mean": 6.2, "truncated": 1, "cph": 302.71, "fails": ["32", "36"]}
+4.57.740.104 I slot print_timing: id  0 | task 12239 | draft acceptance = 0.55805 (  149 accepted /   267 generated), mean len =  2.67
+server errors: 0
+# done 05:04:07

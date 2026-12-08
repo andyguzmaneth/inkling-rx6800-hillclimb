@@ -1,0 +1,85 @@
+gpu-run: NOTICE FROM THE CAMPAIGN OWNER for you, read it now: ~/llm/hc6800/notice/ALL.txt (changed 23:00 UTC)
+20:45:09 server up (nod, GGML_CUDA_DISABLE_GRAPHS=1 GGML_CUDA_NODE_PROF=1 GGML_CUDA_PROF_MIN_LAUNCH=500 GGML_CUDA_PROF_EVERY=32) vram=15096MiB load=1.74
+{"label": "f16-nod", "fill": 2048, "prompt_n": 2048, "pp_tps": 1135.6, "dec_n": 160, "dec_tps_profiled": 47.38, "draft_n": null, "draft_acc": null, "wall_s": 5.2, "load1": 1.68, "text": "MASK,\n    /*.name             =*/ \"top-k mask\",\n  "}
+{"label": "f16-nod", "fill": 30720, "prompt_n": 28676, "pp_tps": 954.1, "dec_n": 160, "dec_tps_profiled": 42.71, "draft_n": null, "draft_acc": null, "wall_s": 33.8, "load1": 1.67, "text": "n_dev_dev);\n        if (state_backend) {\n         "}
+{"label": "f16-nod", "fill": 61440, "prompt_n": 30724, "pp_tps": 664.8, "dec_n": 160, "dec_tps_profiled": 38.86, "draft_n": null, "draft_acc": null, "wall_s": 50.3, "load1": 1.86, "text": "_TYPE_MTP && model->hparams.router_layer < 0 && mo"}
+== request 0 (depth index): graphs=128 span/graph=20.294 ms kernels/graph=16.411 ms
+   other            5.594 ms  34.1%
+   dense_matvec     5.135 ms  31.3%
+   MoE_matvec       3.652 ms  22.3%
+   FA_swa           1.634 ms  10.0%
+   FA_global        0.396 ms   2.4%
+        1.873 ms  11.4%  MUL_MAT|node_|iq4_nl|nt=1
+        1.634 ms  10.0%  F5:MUL|node_|f32|FA:K=f16|nq=1|nkv=1792
+        1.561 ms   9.5%  MUL_MAT_ID|ffn_moe_down-|iq4_nl|nt=6
+        1.491 ms   9.1%  MUL_MAT_ID|ffn_moe_gate_up-|iq2_s|nt=1
+        0.944 ms   5.8%  F4:MUL_MAT|node_|iq4_nl|nt=1
+        0.750 ms   4.6%  F6:MUL_MAT|node_|iq4_nl|nt=1
+        0.722 ms   4.4%  F11:MUL|node_|f32
+        0.685 ms   4.2%  F38:ADD|node_|f32
+        0.655 ms   4.0%  F12:SCALE|ffn_moe_weights_scaled-|f32
+        0.618 ms   3.8%  F8:MUL_MAT|node_|f32|nt=1
+        0.600 ms   3.7%  F64:SUB|node_|f32
+        0.600 ms   3.7%  MUL_MAT_ID|ffn_moe_gate_up-|iq4_nl|nt=1
+== request 1 (depth index): graphs=128 span/graph=22.515 ms kernels/graph=18.626 ms
+   other            5.625 ms  30.2%
+   dense_matvec     5.149 ms  27.6%
+   MoE_matvec       3.655 ms  19.6%
+   FA_global        2.566 ms  13.8%
+   FA_swa           1.629 ms   8.7%
+        2.566 ms  13.8%  F5:MUL|node_|f32|FA:K=f16|nq=1|nkv=30976
+        1.879 ms  10.1%  MUL_MAT|node_|iq4_nl|nt=1
+        1.629 ms   8.7%  F5:MUL|node_|f32|FA:K=f16|nq=1|nkv=1792
+        1.561 ms   8.4%  MUL_MAT_ID|ffn_moe_down-|iq4_nl|nt=6
+        1.495 ms   8.0%  MUL_MAT_ID|ffn_moe_gate_up-|iq2_s|nt=1
+        0.943 ms   5.1%  F4:MUL_MAT|node_|iq4_nl|nt=1
+        0.750 ms   4.0%  F6:MUL_MAT|node_|iq4_nl|nt=1
+        0.727 ms   3.9%  F11:MUL|node_|f32
+        0.685 ms   3.7%  F38:ADD|node_|f32
+        0.659 ms   3.5%  F12:SCALE|ffn_moe_weights_scaled-|f32
+        0.622 ms   3.3%  F8:MUL_MAT|node_|f32|nt=1
+        0.613 ms   3.3%  F64:SUB|node_|f32
+== request 2 (depth index): graphs=128 span/graph=24.755 ms kernels/graph=20.865 ms
+   other            5.668 ms  27.2%
+   dense_matvec     5.156 ms  24.7%
+   FA_global        4.751 ms  22.8%
+20:46:45 server up (f6, GGML_CUDA_DISABLE_GRAPHS=1 GGML_CUDA_NODE_PROF=1 GGML_CUDA_PROF_MIN_LAUNCH=500 GGML_CUDA_PROF_EVERY=32) vram=15838MiB load=2.83
+{"label": "f16-f6", "fill": 2048, "prompt_n": 2048, "pp_tps": 1101.5, "dec_n": 160, "dec_tps_profiled": 107.43, "draft_n": 127, "draft_acc": 116, "wall_s": 3.3, "load1": 2.83, "text": "MASK,\n    /*.name             =*/ \"top-k mask\",\n  "}
+{"label": "f16-f6", "fill": 30720, "prompt_n": 28676, "pp_tps": 954.1, "dec_n": 160, "dec_tps_profiled": 86.24, "draft_n": 140, "draft_acc": 112, "wall_s": 32.0, "load1": 2.46, "text": "n_dev_dev);\n        if (state_backend) {\n         "}
+{"label": "f16-f6", "fill": 61440, "prompt_n": 30724, "pp_tps": 665.3, "dec_n": 160, "dec_tps_profiled": 75.54, "draft_n": 141, "draft_acc": 112, "wall_s": 48.3, "load1": 2.15, "text": "_TYPE_MTP && model->hparams.router_layer < 0 && mo"}
+== request 1 (depth index): graphs=32 span/graph=33.521 ms kernels/graph=29.354 ms
+   MoE_matvec       8.575 ms  29.2%
+   dense_matvec     6.603 ms  22.5%
+   other            6.211 ms  21.2%
+   FA_global        5.251 ms  17.9%
+   FA_swa           2.719 ms   9.3%
+        5.251 ms  17.9%  F5:MUL|node_|f32|FA:K=f16|nq=4|nkv=30976
+        3.870 ms  13.2%  MUL_MAT_ID|ffn_moe_gate_up-|iq2_s|nt=1
+        3.304 ms  11.3%  MUL_MAT_ID|ffn_moe_down-|iq4_nl|nt=6
+        2.719 ms   9.3%  F5:MUL|node_|f32|FA:K=f16|nq=4|nkv=1792
+        2.085 ms   7.1%  MUL_MAT|node_|iq4_nl|nt=4
+        1.401 ms   4.8%  MUL_MAT_ID|ffn_moe_gate_up-|iq4_nl|nt=1
+        1.013 ms   3.5%  F4:MUL_MAT|node_|iq4_nl|nt=4
+        0.848 ms   2.9%  F6:MUL_MAT|node_|iq4_nl|nt=4
+        0.796 ms   2.7%  F66:SUB|node_|f32
+        0.725 ms   2.5%  F25:ADD|l_out-|f32
+        0.715 ms   2.4%  F11:MUL|node_|f32
+        0.675 ms   2.3%  F12:SCALE|ffn_moe_weights_scaled-|f32
+== request 2 (depth index): graphs=32 span/graph=39.061 ms kernels/graph=34.895 ms
+   FA_global       10.724 ms  30.7%
+   MoE_matvec       8.617 ms  24.7%
+   dense_matvec     6.608 ms  18.9%
+   other            6.223 ms  17.8%
+   FA_swa           2.727 ms   7.8%
+       10.724 ms  30.7%  F5:MUL|node_|f32|FA:K=f16|nq=4|nkv=61696
+        3.863 ms  11.1%  MUL_MAT_ID|ffn_moe_gate_up-|iq2_s|nt=1
+        3.305 ms   9.5%  MUL_MAT_ID|ffn_moe_down-|iq4_nl|nt=6
+        2.727 ms   7.8%  F5:MUL|node_|f32|FA:K=f16|nq=4|nkv=1792
+        2.084 ms   6.0%  MUL_MAT|node_|iq4_nl|nt=4
+        1.449 ms   4.2%  MUL_MAT_ID|ffn_moe_gate_up-|iq4_nl|nt=1
+        1.014 ms   2.9%  F4:MUL_MAT|node_|iq4_nl|nt=4
+        0.850 ms   2.4%  F6:MUL_MAT|node_|iq4_nl|nt=4
+        0.797 ms   2.3%  F66:SUB|node_|f32
+        0.724 ms   2.1%  F25:ADD|l_out-|f32
+        0.717 ms   2.1%  F11:MUL|node_|f32
+        0.679 ms   1.9%  F12:SCALE|ffn_moe_weights_scaled-|f32
